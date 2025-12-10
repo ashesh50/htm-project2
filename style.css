@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: palegoldenrod;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto auto auto;
+  grid-gap: 8px;
+  width: 600px;
+  height: 600px;
+  grid-template-areas:
+    "one two three"
+    "one four four"
+    "five six seven"
+    "eight eight seven";
+}
+
+.item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+
+.item1 { background: #f6b1f6; grid-area: one; }
+.item2 { background: #b7e9fa; grid-area: two; }
+.item3 { background: #b7e9fa; grid-area: three; }
+.item4 { background: #b4e6b4; grid-area: four; }
+.item5 { background: #b7e9fa; grid-area: five; }
+.item6 { background: #b7e9fa; grid-area: six; }
+.item7 { background: #f6b1f6; grid-area: seven; }
+.item8 { background: #b4e6b4; grid-area: eight; }
